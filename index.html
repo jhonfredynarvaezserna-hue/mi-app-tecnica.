@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App REBT & RITE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Manual Técnico Interactivo</h1>
+        <p>REBT ⚡ & RITE 🔥 | Herramienta de Consulta</p>
+    </header>
+
+    <div class="contenedor-principal">
+        <div class="botones">
+            <button onclick="cargarInfo('rebt')" class="btn-rebt">⚡ REBT</button>
+            <button onclick="cargarInfo('rite')" class="btn-rite">🔥 RITE</button>
+            <button onclick="cargarInfo('calculadora')">🧮 Calcular</button>
+        </div>
+<button onclick="cargarInfo('tierra')" style="background-color: #6366f1; color: white;">🌱 Tierra</button>
+        <div id="visor" class="visor-contenido">
+            <div class="bienvenida">
+                <h2>¡Bienvenido al Panel de Control!</h2>
+                <p>Selecciona una opción arriba para desplegar la normativa técnica.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Desarrollado para Formación Técnica REBT/RITE - 2024
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
